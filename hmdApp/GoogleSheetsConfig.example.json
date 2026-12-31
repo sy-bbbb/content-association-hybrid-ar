@@ -1,0 +1,5 @@
+{
+  "apiKey": "YOUR_GOOGLE_SHEETS_API_KEY",
+  "labelSheetId": "SPREADSHEET_ID_OF_THE_LABEL_SHEET",
+  "quizSheetId": "SPREADSHEET_ID_OF_THE_QUIZ_SHEET"
+}
